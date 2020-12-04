@@ -19,8 +19,8 @@
 ### 目次
 
 [1. OUTER WILDS](https://github.com/mmr0451/1204_/wiki/advent_calendar_2020_1204#outer-wilds)<br>
-[2. Return of the Obra Dinn](https://github.com/mmr0451/1204_/wiki/advent_calendar_2020_1204#outer-wilds)<br>
-[3. Necrobarista](https://github.com/mmr0451/1204_/wiki/advent_calendar_2020_1204#outer-wilds)<br>
+[2. Return of the Obra Dinn](https://github.com/mmr0451/1204_/wiki/advent_calendar_2020_1204#return-of-the-obra-dinn)<br>
+[3. Necrobarista](https://github.com/mmr0451/1204_/wiki/advent_calendar_2020_1204#necrobarista)<br>
 
 <br>
 
