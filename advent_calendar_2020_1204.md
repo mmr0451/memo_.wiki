@@ -66,8 +66,9 @@
 
 <br>
 
+2020/12/4の時点。<br>
 [Steam購入ページ(2,570円)](https://store.steampowered.com/app/753640/Outer_Wilds/?l=japanese)<br>
-[PS4購入ページ()](https://store.playstation.com/ja-jp/product/UP2470-CUSA09929_00-JPPS400000000001)<br>
+[PS4購入ページ(2,962円)](https://store.playstation.com/ja-jp/product/UP2470-CUSA09929_00-JPPS400000000001)<br>
 
 
 <br>
