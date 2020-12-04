@@ -66,10 +66,9 @@
 
 <br>
 
-2020/12/4の時点。<br>
-[Steam購入ページ(2,570円)](https://store.steampowered.com/app/753640/Outer_Wilds/?l=japanese)<br>
-[PS4購入ページ(2,962円)](https://store.playstation.com/ja-jp/product/UP2470-CUSA09929_00-JPPS400000000001)<br>
-
+[Steam 購入ページ(2,570円)](https://store.steampowered.com/app/753640/Outer_Wilds/?l=japanese)<br>
+[PS4 購入ページ(2,962円)](https://store.playstation.com/ja-jp/product/UP2470-CUSA09929_00-JPPS400000000001)<br>
+値段は。2020/12/4の時点。<br>
 
 <br>
 <br>
@@ -97,10 +96,10 @@
 
 <br>
 
-[Steam 購入ページ](https://store.steampowered.com/app/653530/Return_of_the_Obra_Dinn/?l=japanese)<br>
-[PS4 購入ページ](https://store.playstation.com/ja-jp/product/JP2920-CUSA17814_00-ROTODBASEGAME001)<br>
-[Switch 購入ページ](https://store-jp.nintendo.com/list/software/70010000024506.html)<br>
-
+[Steam 購入ページ(2,050円)](https://store.steampowered.com/app/653530/Return_of_the_Obra_Dinn/?l=japanese)<br>
+[PS4 購入ページ(2,250円)](https://store.playstation.com/ja-jp/product/JP2920-CUSA17814_00-ROTODBASEGAME001)<br>
+[Switch 購入ページ(2,250円)](https://store-jp.nintendo.com/list/software/70010000024506.html)<br>
+値段は。2020/12/4の時点。<br>
 
 <br>
 <br>
@@ -128,4 +127,11 @@
 (プレイ時間がとても短いです。)<br>
 
 
-[Steam 購入ページ](https://store.steampowered.com/app/725270/Necrobarista/?l=japanese)<br>
+[Steam 購入ページ(1,980円)](https://store.steampowered.com/app/725270/Necrobarista/?l=japanese)<br>
+
+<br>
+<br>
+
+突貫工事ですが。<br>
+こんな感じの記事になりました。<br>
+読んでいただき。ありがとうございました。<br>
