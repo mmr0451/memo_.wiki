@@ -128,6 +128,7 @@
 
 
 [Steam 購入ページ(1,980円)](https://store.steampowered.com/app/725270/Necrobarista/?l=japanese)<br>
+値段は。2020/12/4の時点。<br>
 
 <br>
 <br>
