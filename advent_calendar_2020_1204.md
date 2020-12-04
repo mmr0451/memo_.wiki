@@ -32,11 +32,6 @@
 ## OUTER WILDS
 プレイできる環境：windows / PS4<br>
 <br>
-私がプレイした環境はPS4です。<br>
-個人的には宇宙船の操作が難しいので。<br>
-コントローラーがおすすめだと思っています。
-
-<br>
 
 **あらすじ**<br>
 プレイヤーは。ある惑星の住民です。<br>
@@ -63,13 +58,15 @@
 <br>
 いいことばかり書いていますが。<br>
 宇宙船の操縦が難しいです。<br>
-慣れれば手足のように動かせます。が。慣れるまでがとにかく大変です。<br>
+コントローラーがおすすめだと思っています。<br>
+慣れれば。手足のように動かせます。が。<br>
+慣れるまでがとにかく大変です。<br>
 いっぱい死ぬと思います。たくさん練習してください。<br>
 
 <br>
 
-[PS4購入ページ](https://store.playstation.com/ja-jp/product/UP2470-CUSA09929_00-JPPS400000000001)<br>
 [Steam購入ページ](https://store.steampowered.com/app/753640/Outer_Wilds/?l=japanese)<br>
+[PS4購入ページ](https://store.playstation.com/ja-jp/product/UP2470-CUSA09929_00-JPPS400000000001)<br>
 
 
 <br>
@@ -77,10 +74,6 @@
 
 ## Return of the Obra Dinn
 プレイできる環境：windows / mac / PS4 / Switch<br>
-<br>
-私がプレイした環境はPS4です。<br>
-操作系で困ることはないので。<br>
-好きな環境でプレイしていいと思います。<br>
 
 <br>
 
@@ -99,3 +92,37 @@
 人に聞いたりすることで突破できることもあります。<br>
 可能であれば。誰かとプレイするのがおすすめです。<br>
 
+<br>
+
+[Steam 購入ページ](https://store.steampowered.com/app/653530/Return_of_the_Obra_Dinn/?l=japanese)<br>
+[PS4 購入ページ](https://store.playstation.com/ja-jp/product/JP2920-CUSA17814_00-ROTODBASEGAME001)<br>
+[Switch 購入ページ](https://store-jp.nintendo.com/list/software/70010000024506.html)<br>
+
+
+<br>
+<br>
+
+## Necrobarista
+プレイできる環境：windows<br>
+<br>
+[BITSUMMIT](https://bitsummit.org/ja/about/)で遠い昔に遊んで以来。<br>
+楽しみにしていました。<br>
+
+**あらすじ**<br>
+あの世とこの世の狭間にあるターミナル。<br>
+死者が最後の24時間を過ごす場所。<br>
+プレイヤーは。ここで起きる出来事を。観測します。<br>
+<br>
+3Dノベルゲームです。<br>
+良いカット。程よいテンポ。心地よいやり取り。<br>
+<br>
+多くを語ると。もったいないので。<br>
+[PV](https://www.youtube.com/watch?v=9R8fPRfRQ6w)を見て。気になったのなら。ぜひ。<br>
+
+ただ。<br>
+いろいろ。もっとやりたいことが。<br>
+あったんだろうなという気がしています。<br>
+(プレイ時間がとても短いです。)<br>
+
+
+[Steam 購入ページ](https://store.steampowered.com/app/725270/Necrobarista/?l=japanese)<br>
