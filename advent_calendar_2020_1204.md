@@ -1,5 +1,3 @@
-この記事は
-<br>
 **[softdeviceのみんなでゆるく記事を書く。 Advent Calendar 2020](https://adventar.org/calendars/5794)**
 <br>
 12/4の記事です。
