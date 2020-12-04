@@ -23,11 +23,11 @@
 <br>
 
 
-***
+
 
 <br>
 
-### OUTER WILDS
+## OUTER WILDS
 プレイできる環境：windows / PS4<br>
 <br>
 私がプレイした環境はPS4です。<br>
@@ -66,11 +66,11 @@
 [PS4購入ページ](https://store.playstation.com/ja-jp/product/UP2470-CUSA09929_00-JPPS400000000001)<br>
 [Steam購入ページ](https://store.steampowered.com/app/753640/Outer_Wilds/?l=japanese)<br>
 
-***
 
 <br>
+<br>
 
-### Return of the Obra Dinn
+## Return of the Obra Dinn
 プレイできる環境：windows / mac / PS4 / Switch<br>
 <br>
 私がプレイした環境はPS4です。<br>
@@ -79,7 +79,6 @@
 <br>
 
 **あらすじ**<br>
-<br>
 プレイヤーは、何かが起きた船「オブラ・ディン号」へ乗り込みます。<br>
 この船で何が起こったのか？を調査します。<br>
 ただし、船には生きた人の姿はすでにありません。<br>
@@ -87,4 +86,9 @@
 死にまつわる過去を再現することができます。<br>
 乗員乗客、船に存在した人の死を再現していくことで<br>
 ばらばらの情報をまとめていきます。<br>
-
+<br>
+とにかく難しいです。優しくないです。<br>
+ただ、謎が解けたときの気持ちよさがとても良いです。<br>
+一応。ある程度は調べ物をしたり、人に聞いたりすることで突破できることもあります。
+人とプレイすることが可能であれば。
+ぜひ。それをおすすめします。
