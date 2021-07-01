@@ -12,3 +12,20 @@ Chrome
 
 ***
 
+### **もくじ**
+1. [google spreadsheetを作る。](#google-spreadsheetを作る。)
+1. google spreadsheetにアクセスする。
+1. セルに書き込む。
+1. シート内を検索。
+1. 文字を置換。
+1. 一定時間おきにスクリプトを実行する。
+1. 次のセルに記入。
+1. おまけ。お世話になっているchrome拡張。
+
+
+***
+
+### google spreadsheetを作る。
+
+ - [hoge](#hoge)
+
