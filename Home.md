@@ -1,1 +1,1 @@
-Welcome to the memo_ wiki!
+いろいろな記録を残すところである。
