@@ -4,8 +4,7 @@
 1. [テキスト表示](#テキスト表示)
 1. [入力](#入力)
 1. [アラート](#アラート)
-1. 変数
-1. アートボード作成/削除
+1. [アートボード追加/削除](#アートボード追加/削除)
 
 
 ***
@@ -141,36 +140,28 @@ Test_jsx: {
 ```jsx
 Test_jsx: {
     
-    // dialog
-    // 今気がついたのですが、「"アートボードを作成"」の部分が、ダイアログのタイトルになります
-    var dialog = new Window("dialog","アートボードを作成",[0,0,300,200]);
-
-    // text
-    dialog.add ("statictext", [0,0,90,40], "テキスト");
-
-    // input box
-    var empty_box = dialog.add("edittext",[90,0,140,40],"100");
-
-    // cancel button
-    var btn_cancel = dialog.add("button",[0,50,100,100],"Cancel",{name:'cancel'});
-
-
-    // キャンセルボタンを押すとアラートが表示される
-    btn_cancel.onClick = function() {
-        alert ("なにかを注意してください", "タイトル");
-        dialog.close();
-    }
-
-
-    // dialog center
-    dialog.center();
-
-    // dialog show
-    dialog.show();
+    // これは閉じる処理は必要ないです
+    alert ("なにかを注意してください", "タイトル");
 
 }
 ```
 
+<img width="532" alt="スクリーンショット 2021-07-16 21 40 14" src="https://user-images.githubusercontent.com/45248018/125949132-29e7ae33-98dc-44de-a6c3-ccea7a093f77.png">
+
 [alertのtitleが表示されないのはmacだからだそうです。](https://www.m2design.co.jp/m2lab/2017/06/19/ktips-ai-02-script/)
 
 
+***
+
+
+### アートボード追加/削除
+
+
+```jsx
+Test_jsx: {
+    
+    // これは閉じる処理は必要ないです
+    alert ("なにかを注意してください", "タイトル");
+
+}
+```
