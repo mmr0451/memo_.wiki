@@ -4,7 +4,8 @@
 1. [テキスト表示](#テキスト表示)
 1. [入力](#入力)
 1. [アラート](#アラート)
-1. [アートボード追加/削除](#アートボード追加/削除)
+1. [アートボード追加](#アートボード追加)
+1. [アートボード削除](#アートボード削除)
 1. [お世話になった記事](#お世話になった記事)
 
 
@@ -155,7 +156,74 @@ Test_jsx: {
 ***
 
 
-### アートボード追加/削除
+### アートボード追加
+
+
+```jsx
+Test_jsx: {
+    
+    // ほとんどこの人の記事を参考にしています。これ読んだほうがわかりやすいです。
+    // Illustratorのアートボードを自動作成するツールを作ってみた。
+    // https://qiita.com/onebitious/items/f855ecd1dd7d6c422b2c
+    
+
+    // ドキュメント
+    var doc = app.activeDocument;
+    // アートボード
+    var board = doc.artboards;
+
+
+    // アートボードのインデックス
+    // 公式ドキュメントより　getActiveArtboardIndex
+    // 「Retrieves the index position of the active artboard in the document's list. Returns the 0-based index.」
+    // 「リスト内のアクティブなアートボードの0番目を返す(と思う)」この場合、新規作成で作ったアートボードのこと
+    var index = board.getActiveArtboardIndex(); 
+
+    // アートボードの座標
+    // 公式ドキュメントより　artboardRect
+    // 「Size and position of the artboard.」
+    // 「アートボードのサイズと位置」
+    var boardRect = doc.artboards[index].artboardRect; 
+
+
+    // 座標取得
+    var X1 = boardRect[0]; //左上のX座標
+    var Y1 = boardRect[1]; //左上のY座標
+    var X2 = boardRect[2]; //右下のX座標
+    var Y2 = boardRect[3]; //右下のY座標
+
+    // アラートで中の数字が見たいときは、こんな感じ
+    alert (boardRect, "ここにテキストを書いても表示されない、なんでだろうね");
+
+    // アートボードの幅と高さを取得
+    var boardW = X2 - X1; //アートボードの横幅
+    var boardH = Y2 - Y1; //アートボードの高さ
+
+
+    // アートボードの間隔
+    // 縦横と別で指定したい場合は、もう一つ変数を作ればOK
+    // 今は縦横共通で、50の隙間を作るようにしている
+    var margin_num = 50;
+
+
+    // 初期のアートボードの横にアートボードを追加
+    // ([X1 + (boardW + margin_num)]) は、こんな感じ ([左上のX座標 + (アートボードの横幅 + アートボードの隙間)])
+    board.add([X1 + (boardW + margin_num), Y1, X2 + (boardW + margin_num), Y2]);
+
+    /*
+    // 下に追加する場合はこっち
+    // 初期のアートボードの下にアートボードを追加
+    board.add([X1, Y1 + (boardH - margin_num), X2, Y2 + (boardH - margin_num)]);
+    */
+
+}
+```
+
+
+***
+
+
+### アートボード削除
 
 
 ```jsx
@@ -173,5 +241,6 @@ Test_jsx: {
 
 ### お世話になった記事
 
-
+コメントも細かく書いてあって。  
+すごくわかりやすいです。  
 [Illustratorのアートボードを自動作成するツールを作ってみた。](https://qiita.com/onebitious/items/f855ecd1dd7d6c422b2c)
