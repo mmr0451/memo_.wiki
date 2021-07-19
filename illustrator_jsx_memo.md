@@ -79,7 +79,7 @@ Test_jsx: {
     // もとの座標
     //var btn_cancel = dialog.add("button",[0,0,100,50],"Cancel",{name:'cancel'});
 
-    // cancel
+    // cancel　これがないと、ダイアログを閉じれないので気をつけてください
     btn_cancel.onClick = function(){ dialog.close(); }
 
     // dialog center
