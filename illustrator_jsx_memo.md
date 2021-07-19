@@ -219,6 +219,11 @@ Test_jsx: {
 }
 ```
 
+  
+アラートを出したらこんな感じ(中の数字は環境によって違います。)  
+<img width="532" alt="スクリーンショット 2021-07-19 21 30 39" src="https://user-images.githubusercontent.com/45248018/126161981-a11715dd-812a-4e44-b7d6-c8f9b5744dbf.png">
+
+
 
 ***
 
@@ -241,6 +246,13 @@ Test_jsx: {
 
 ### お世話になった記事
 
+  
+
+公式のドキュメント  
+気になるワードを検索してみよう。  
+[ILLUSTRATOR SCRIPTING](https://www.adobe.com/devnet/illustrator/scripting.html)
+
+  
 
 丁寧に書いてあって、すごくわかりやすいです。  
 [Illustratorのアートボードを自動作成するツールを作ってみた。](https://qiita.com/onebitious/items/f855ecd1dd7d6c422b2c)
