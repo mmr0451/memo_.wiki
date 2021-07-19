@@ -255,17 +255,18 @@ Test_jsx: {
 ### お世話になった記事
 
   
-
 公式のドキュメント  
 気になるワードを検索してみよう。  
 [ILLUSTRATOR SCRIPTING](https://www.adobe.com/devnet/illustrator/scripting.html)
-
   
 
 丁寧に書いてあって、すごくわかりやすいです。  
 [Illustratorのアートボードを自動作成するツールを作ってみた。](https://qiita.com/onebitious/items/f855ecd1dd7d6c422b2c)
-
   
 
 アラートの種類について参考にしました。  
 [Kの小技 Illustrator-02 スクリプトで規則正しくオブジェクトを描画](https://www.m2design.co.jp/m2lab/2017/06/19/ktips-ai-02-script/)
+
+  
+おおよそ欲しいプラグインがあると思う。  
+[三階ラボ](https://3fl.jp/d/is/)
