@@ -283,3 +283,6 @@ Test_jsx: {
   
 おおよそ欲しいプラグインがあると思う。  
 [三階ラボ](https://3fl.jp/d/is/)
+
+すごい  
+[s.h's page - [Illustrator] JavaScript scripts](http://shspage.com/aijs/)
