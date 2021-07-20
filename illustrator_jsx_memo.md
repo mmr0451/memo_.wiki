@@ -2,8 +2,8 @@
 1. [フレーム](#フレーム)
 1. [ダイアログとボタン](#ダイアログとボタン)
 1. [テキスト表示](#テキスト表示)
-1. [入力](#入力)
 1. [アラート](#アラート)
+1. [入力](#入力)
 1. [アートボード追加](#アートボード追加)
 1. [アートボード削除](#アートボード削除)
 1. [お世話になった記事](#お世話になった記事)
@@ -98,6 +98,27 @@ Test_jsx: {
 ***
 
 
+
+### アラート
+
+
+```jsx
+Test_jsx: {
+    
+    // これは閉じる処理は必要ないです
+    alert ("なにかを注意してください", "タイトル");
+
+}
+```
+
+<img width="532" alt="スクリーンショット 2021-07-16 21 40 14" src="https://user-images.githubusercontent.com/45248018/125949132-29e7ae33-98dc-44de-a6c3-ccea7a093f77.png">
+
+[alertのtitleが表示されないのはmacだからだそうです。](https://www.m2design.co.jp/m2lab/2017/06/19/ktips-ai-02-script/)
+
+
+***
+
+
 ### 入力
 
 ```jsx
@@ -143,26 +164,6 @@ Test_jsx: {
 <img width="412" alt="スクリーンショット 2021-07-16 16 48 54" src="https://user-images.githubusercontent.com/45248018/125913377-2ed55b5d-10e2-47da-bb5c-ea5c125fb77f.png">
 
 <img width="532" alt="スクリーンショット 2021-07-20 14 23 17" src="https://user-images.githubusercontent.com/45248018/126266367-3b02bd4a-57b4-4326-810b-40cee14e2a50.png">
-
-
-***
-
-
-### アラート
-
-
-```jsx
-Test_jsx: {
-    
-    // これは閉じる処理は必要ないです
-    alert ("なにかを注意してください", "タイトル");
-
-}
-```
-
-<img width="532" alt="スクリーンショット 2021-07-16 21 40 14" src="https://user-images.githubusercontent.com/45248018/125949132-29e7ae33-98dc-44de-a6c3-ccea7a093f77.png">
-
-[alertのtitleが表示されないのはmacだからだそうです。](https://www.m2design.co.jp/m2lab/2017/06/19/ktips-ai-02-script/)
 
 
 ***
