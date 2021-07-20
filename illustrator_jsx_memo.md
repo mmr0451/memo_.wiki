@@ -31,18 +31,19 @@ Test_jsx: {
 ```jsx
 Test_jsx: {
     
-    // dialog [x,y,x,y] [左上のx,左上のy、右下のx,右下のy]
-    // この場合は「横300 x　縦200」になる
+    // dialog [x,y,x,y] 基点について[左上のx,左上のy、右下のx,右下のy]
+    // この場合はダイアログのサイズが「横300 x　縦200」になる
+    // ややこしいんですが、左上の座標は0で、右下の座標がX300Y200ということ
+    // ダイアログのテキストは「"アートボードを作成"」の中身を変更すればOK
     var dialog = new Window("dialog","アートボードを作成",[0,0,300,200]);
 
     // button [x,y,x,y] [左上のx,左上のy、右下のx,右下のy]
-    // ダイアログの左上を基点に「横100 x 縦50」のボタンが表示される
+    // ダイアログの左上を基点に「横100 x 縦50」サイズのボタンが表示される
     // ボタンの中のテキストは「"Cancel"」の中身を変更すればOK
     var btn_cancel = dialog.add("button",[0,0,100,50],"Cancel",{name:'cancel'});
 
     // キャンセルの処理
-    // ダイアログを出したあとに、ウィンドウを閉じる処理を書かないと再起動が必要になる
-    // 非常に注意してください
+    // ウィンドウを閉じる処理を書かないとイラレを強制終了することになる(ダイアログを閉じる方法がないので)
     btn_cancel.onClick = function(){ dialog.close(); }
 
     // ダイアログ表示位置をモニターの中心に移動(デフォルトは左上基準)
@@ -103,7 +104,6 @@ Test_jsx: {
 Test_jsx: {
     
     // dialog
-    // 今気がついたのですが、「"アートボードを作成"」の部分が、ダイアログのタイトルになります
     var dialog = new Window("dialog","アートボードを作成",[0,0,300,200]);
 
     // text
@@ -113,13 +113,23 @@ Test_jsx: {
     // 「"100"」の部分はデフォルトの数値
     // ("edittext",[90,0,140,40])で、空欄
     // ("edittext",[90,0,140,40],"")でもOK
-    var empty_box = dialog.add("edittext",[90,0,140,40],"100");
+    var text_box = dialog.add("edittext",[90,0,140,40],"100");
 
     // button
-    var btn_cancel = dialog.add("button",[0,50,100,100],"Cancel",{name:'cancel'});
+    var btn_cancel = dialog.add("button",[0,50,100,100],"Ok",{name:'ok'});
     
-    // cancel
-    btn_cancel.onClick = function(){ dialog.close(); }
+    // ok
+    // アラートが出るようにして、入力した数字を確認する
+    btn_cancel.onClick = function(){
+        
+        // 入力したテキストを数字に変換
+        var input_num = parseInt(text_box.text);
+        // アラートで、入力したテキストを表示
+        alert(input_num);
+
+        // ダイアログを閉じる
+        dialog.close();
+    }
 
     // dialog center
     dialog.center();
@@ -131,6 +141,8 @@ Test_jsx: {
 ```
 
 <img width="412" alt="スクリーンショット 2021-07-16 16 48 54" src="https://user-images.githubusercontent.com/45248018/125913377-2ed55b5d-10e2-47da-bb5c-ea5c125fb77f.png">
+
+<img width="532" alt="スクリーンショット 2021-07-20 14 23 17" src="https://user-images.githubusercontent.com/45248018/126266367-3b02bd4a-57b4-4326-810b-40cee14e2a50.png">
 
 
 ***
