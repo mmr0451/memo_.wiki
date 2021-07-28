@@ -6,6 +6,7 @@
 1. [入力](#入力)
 1. [アートボード追加](#アートボード追加)
 1. [アートボード削除](#アートボード削除)
+1. [アートボード名一括変換](#アートボード名一括変換)
 1. [お世話になった記事](#お世話になった記事)
 
 
@@ -261,6 +262,78 @@ Test_jsx: {
 
 }
 ```
+
+
+***
+
+
+### アートボード名一括変換
+
+
+```jsx
+Test_jsx: {
+    
+    // ダイアログを作成
+    var dialog = new Window("dialog","アートボード名を一括変更",[0,0,270,150]);
+
+    // ボタンを作成
+    var btnCancel = dialog.add("button",[10,100,130,130],"Cancel",{name:'cancel'});
+    var btnOK = dialog.add("button",[140,100,260,130],"OK",{name:'ok'});
+
+    // 入力ボックスを追加
+    var name_box = dialog.add("edittext",[30,30,180,60],"アートボード名");
+    // 固定文字を追加
+    dialog.add ("statictext", [200,30,250,60], "+ 連番");
+    
+
+    // OKボタンが押されたら実行する
+    btnOK.onClick = function() {
+        // アートボードの名前を表示
+        var doc_b = activeDocument.artboards;
+        //現在のアートボード名を確認
+        var checkName = doc_b;
+ 
+
+        // 入力した文字
+        var string1 = String(name_box.text);
+ 
+        // アートボードの総数を取得
+        var doc = app.activeDocument;
+        // doc.artboards.lengthで、アートボードの数がわかる
+        var artbord_length = doc.artboards.length;
+        
+        // アートボードの名前を変更
+        // iがアートボードの数より大きくなるまで繰り返す
+        // checkName[]　アートボードは0,1,2,3...と続いているので、iの数値と同時に上昇していくように
+        // checkName[i].name = string1 + (i + 1)　最終的な名前 string1(入力した文字) + (i + 1)
+        for (var i=0; i<artbord_length; i++) {
+            checkName[i].name = string1 + (i + 1);
+        }
+
+        // 忘れずにダイアログを閉じる処理を描く
+        // 閉じないと処理が終わったのに、ダイアログが残るので
+        dialog.close();
+    }
+
+
+    
+    //キャンセルの処理
+    btnCancel.onClick = function(){
+        dialog.close();
+    }
+    // これでもOK(改行していないだけ)
+    //btnCancel.onClick = function(){dialog.close();}
+
+    // ダイアログ表示位置をモニターの中心に移動(デフォルトは左上)
+    dialog.center();
+
+    // 作成したダイアログを表示
+    dialog.show();
+
+}
+```
+
+<img width="382" alt="スクリーンショット 2021-07-28 14 36 19" src="https://user-images.githubusercontent.com/45248018/127269654-20cb2a5d-c24e-4267-b316-85059077f3bf.png">
 
 
 ***
