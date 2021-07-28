@@ -335,6 +335,10 @@ Test_jsx: {
 
 <img width="382" alt="スクリーンショット 2021-07-28 14 36 19" src="https://user-images.githubusercontent.com/45248018/127269654-20cb2a5d-c24e-4267-b316-85059077f3bf.png">
 
+  
+　ちなみに、アートボードオプションから一括で名前が変更できます。  
+<img width="369" alt="スクリーンショット 2021-07-28 14 43 05" src="https://user-images.githubusercontent.com/45248018/127269897-6836f470-0563-465d-a187-868c640cb7b4.png">
+
 
 ***
 
