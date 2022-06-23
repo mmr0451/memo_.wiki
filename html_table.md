@@ -53,7 +53,7 @@ td {
 
 
 [border-collapse](https://developer.mozilla.org/ja/docs/Web/CSS/border-collapse)
-> border-collapse は [CSS](https://developer.mozilla.org/ja/docs/Web/CSS) のプロパティで、表 ([<table>](https://developer.mozilla.org/ja/docs/Web/HTML/Element/table)) の中のセルが境界を共有するか分離するかを設定します。
+> border-collapse は [CSS](https://developer.mozilla.org/ja/docs/Web/CSS) のプロパティで、表 [table](https://developer.mozilla.org/ja/docs/Web/HTML/Element/table)の中のセルが境界を共有するか分離するかを設定します。
 
 
 ***
