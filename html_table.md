@@ -58,6 +58,10 @@ td {
 [border](https://developer.mozilla.org/ja/docs/Web/CSS/border)
 > border は [CSS](https://developer.mozilla.org/ja/docs/Web/CSS) の [一括指定](https://developer.mozilla.org/ja/docs/Web/CSS/Shorthand_properties)プロパティで、要素の境界を設定します。これは [border-width](https://developer.mozilla.org/ja/docs/Web/CSS/border-width), [border-style](https://developer.mozilla.org/ja/docs/Web/CSS/border-style), [border-color](https://developer.mozilla.org/ja/docs/Web/CSS/border-color) の値を設定します。
 
+[tr](https://html-coding.co.jp/annex/dictionary/html/tr/)
+> 「TR」とは「table row」の略で表の行部分（横方向）を指定するタグです。
 
+[td](https://html-coding.co.jp/annex/dictionary/html/td/)
+> 「TD」とは「table data」の略で、テーブルセルの内容を指定します。
 
 ***
