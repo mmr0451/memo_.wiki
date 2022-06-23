@@ -1,5 +1,6 @@
 ### 目次
 1. [table_簡単な形](#table_簡単な形)
+1. [table_簡単な形](#table_簡単な形)
 
 
 
@@ -65,3 +66,60 @@ td {
 > 「TD」とは「table data」の略で、テーブルセルの内容を指定します。
 
 ***
+
+### 列を指定
+
+```html
+
+<table>
+    <tbody>
+        <tr>
+            <td>あいうえお</td>
+            <td>かきくけこ</td>
+        </tr>
+        <tr>
+            <td>たちつてと</td>
+            <td>さしすせそ</td>
+        </tr>
+        <tr>
+            <td>なにぬねの</td>
+            <td>はひふへほ</td>
+        </tr>
+    </tbody>
+</table>
+
+
+```
+
+```css
+
+/*セル境界を共有*/
+table {
+  border-collapse: collapse;
+}
+
+/*一本線表示*/
+td {
+    border: 1px solid #333;
+}
+
+/*一列目*/
+table tr td:nth-of-type(1){
+  background-color:gray;
+}
+
+
+```
+
+ー  
+結果
+
+<img width="177" alt="スクリーンショット 2022-06-23 15 41 03" src="https://user-images.githubusercontent.com/45248018/175232268-c7c99216-a0d1-434e-b9f9-3ef8e7ed7498.png">
+
+
+ー  
+
+
+[:nth-of-type()](https://developer.mozilla.org/ja/docs/Web/CSS/:nth-of-type)
+> 引用
+
